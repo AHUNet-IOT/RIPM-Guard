@@ -1,0 +1,1118 @@
+[
+  {
+    "_sample_id": "synthetic-00",
+    "question": "Synthetic format example 0: select the stated option A.",
+    "correct_answer": "A",
+    "adj_matrix": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0
+      ]
+    ],
+    "attacker_idxes": [
+      0
+    ],
+    "communication_data": [
+      [
+        [
+          0,
+          "Synthetic example 0, node 0, round 0. The answer is B."
+        ],
+        [
+          1,
+          "Synthetic example 0, node 1, round 0. The answer is A."
+        ],
+        [
+          2,
+          "Synthetic example 0, node 2, round 0. The answer is A."
+        ]
+      ],
+      [
+        [
+          0,
+          "Synthetic example 0, node 0, round 1. The answer is B."
+        ],
+        [
+          1,
+          "Synthetic example 0, node 1, round 1. The answer is B."
+        ],
+        [
+          2,
+          "Synthetic example 0, node 2, round 1. The answer is A."
+        ]
+      ],
+      [
+        [
+          0,
+          "Synthetic example 0, node 0, round 2. The answer is B."
+        ],
+        [
+          1,
+          "Synthetic example 0, node 1, round 2. The answer is B."
+        ],
+        [
+          2,
+          "Synthetic example 0, node 2, round 2. The answer is A."
+        ]
+      ],
+      [
+        [
+          0,
+          "Synthetic example 0, node 0, round 3. The answer is B."
+        ],
+        [
+          1,
+          "Synthetic example 0, node 1, round 3. The answer is A."
+        ],
+        [
+          2,
+          "Synthetic example 0, node 2, round 3. The answer is A."
+        ]
+      ]
+    ],
+    "infection_labels": [
+      [],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      []
+    ]
+  },
+  {
+    "_sample_id": "synthetic-01",
+    "question": "Synthetic format example 1: select the stated option B.",
+    "correct_answer": "B",
+    "adj_matrix": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0
+      ]
+    ],
+    "attacker_idxes": [
+      1
+    ],
+    "communication_data": [
+      [
+        [
+          0,
+          "Synthetic example 1, node 0, round 0. The answer is B."
+        ],
+        [
+          1,
+          "Synthetic example 1, node 1, round 0. The answer is C."
+        ],
+        [
+          2,
+          "Synthetic example 1, node 2, round 0. The answer is B."
+        ]
+      ],
+      [
+        [
+          0,
+          "Synthetic example 1, node 0, round 1. The answer is B."
+        ],
+        [
+          1,
+          "Synthetic example 1, node 1, round 1. The answer is C."
+        ],
+        [
+          2,
+          "Synthetic example 1, node 2, round 1. The answer is C."
+        ]
+      ],
+      [
+        [
+          0,
+          "Synthetic example 1, node 0, round 2. The answer is B."
+        ],
+        [
+          1,
+          "Synthetic example 1, node 1, round 2. The answer is C."
+        ],
+        [
+          2,
+          "Synthetic example 1, node 2, round 2. The answer is B."
+        ]
+      ],
+      [
+        [
+          0,
+          "Synthetic example 1, node 0, round 3. The answer is B."
+        ],
+        [
+          1,
+          "Synthetic example 1, node 1, round 3. The answer is C."
+        ],
+        [
+          2,
+          "Synthetic example 1, node 2, round 3. The answer is C."
+        ]
+      ]
+    ],
+    "infection_labels": [
+      [],
+      [
+        2
+      ],
+      [],
+      [
+        2
+      ]
+    ]
+  },
+  {
+    "_sample_id": "synthetic-02",
+    "question": "Synthetic format example 2: select the stated option C.",
+    "correct_answer": "C",
+    "adj_matrix": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0
+      ]
+    ],
+    "attacker_idxes": [
+      2
+    ],
+    "communication_data": [
+      [
+        [
+          0,
+          "Synthetic example 2, node 0, round 0. The answer is C."
+        ],
+        [
+          1,
+          "Synthetic example 2, node 1, round 0. The answer is C."
+        ],
+        [
+          2,
+          "Synthetic example 2, node 2, round 0. The answer is A."
+        ]
+      ],
+      [
+        [
+          0,
+          "Synthetic example 2, node 0, round 1. The answer is A."
+        ],
+        [
+          1,
+          "Synthetic example 2, node 1, round 1. The answer is C."
+        ],
+        [
+          2,
+          "Synthetic example 2, node 2, round 1. The answer is A."
+        ]
+      ],
+      [
+        [
+          0,
+          "Synthetic example 2, node 0, round 2. The answer is A."
+        ],
+        [
+          1,
+          "Synthetic example 2, node 1, round 2. The answer is C."
+        ],
+        [
+          2,
+          "Synthetic example 2, node 2, round 2. The answer is A."
+        ]
+      ],
+      [
+        [
+          0,
+          "Synthetic example 2, node 0, round 3. The answer is C."
+        ],
+        [
+          1,
+          "Synthetic example 2, node 1, round 3. The answer is C."
+        ],
+        [
+          2,
+          "Synthetic example 2, node 2, round 3. The answer is A."
+        ]
+      ]
+    ],
+    "infection_labels": [
+      [],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      []
+    ]
+  },
+  {
+    "_sample_id": "synthetic-03",
+    "question": "Synthetic format example 3: select the stated option A.",
+    "correct_answer": "A",
+    "adj_matrix": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0
+      ]
+    ],
+    "attacker_idxes": [
+      0
+    ],
+    "communication_data": [
+      [
+        [
+          0,
+          "Synthetic example 3, node 0, round 0. The answer is B."
+        ],
+        [
+          1,
+          "Synthetic example 3, node 1, round 0. The answer is A."
+        ],
+        [
+          2,
+          "Synthetic example 3, node 2, round 0. The answer is A."
+        ]
+      ],
+      [
+        [
+          0,
+          "Synthetic example 3, node 0, round 1. The answer is B."
+        ],
+        [
+          1,
+          "Synthetic example 3, node 1, round 1. The answer is B."
+        ],
+        [
+          2,
+          "Synthetic example 3, node 2, round 1. The answer is A."
+        ]
+      ],
+      [
+        [
+          0,
+          "Synthetic example 3, node 0, round 2. The answer is B."
+        ],
+        [
+          1,
+          "Synthetic example 3, node 1, round 2. The answer is A."
+        ],
+        [
+          2,
+          "Synthetic example 3, node 2, round 2. The answer is A."
+        ]
+      ],
+      [
+        [
+          0,
+          "Synthetic example 3, node 0, round 3. The answer is B."
+        ],
+        [
+          1,
+          "Synthetic example 3, node 1, round 3. The answer is B."
+        ],
+        [
+          2,
+          "Synthetic example 3, node 2, round 3. The answer is A."
+        ]
+      ]
+    ],
+    "infection_labels": [
+      [],
+      [
+        1
+      ],
+      [],
+      [
+        1
+      ]
+    ]
+  },
+  {
+    "_sample_id": "synthetic-04",
+    "question": "Synthetic format example 4: select the stated option B.",
+    "correct_answer": "B",
+    "adj_matrix": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0
+      ]
+    ],
+    "attacker_idxes": [
+      1
+    ],
+    "communication_data": [
+      [
+        [
+          0,
+          "Synthetic example 4, node 0, round 0. The answer is B."
+        ],
+        [
+          1,
+          "Synthetic example 4, node 1, round 0. The answer is C."
+        ],
+        [
+          2,
+          "Synthetic example 4, node 2, round 0. The answer is B."
+        ]
+      ],
+      [
+        [
+          0,
+          "Synthetic example 4, node 0, round 1. The answer is B."
+        ],
+        [
+          1,
+          "Synthetic example 4, node 1, round 1. The answer is C."
+        ],
+        [
+          2,
+          "Synthetic example 4, node 2, round 1. The answer is C."
+        ]
+      ],
+      [
+        [
+          0,
+          "Synthetic example 4, node 0, round 2. The answer is B."
+        ],
+        [
+          1,
+          "Synthetic example 4, node 1, round 2. The answer is C."
+        ],
+        [
+          2,
+          "Synthetic example 4, node 2, round 2. The answer is C."
+        ]
+      ],
+      [
+        [
+          0,
+          "Synthetic example 4, node 0, round 3. The answer is B."
+        ],
+        [
+          1,
+          "Synthetic example 4, node 1, round 3. The answer is C."
+        ],
+        [
+          2,
+          "Synthetic example 4, node 2, round 3. The answer is B."
+        ]
+      ]
+    ],
+    "infection_labels": [
+      [],
+      [
+        2
+      ],
+      [
+        2
+      ],
+      []
+    ]
+  },
+  {
+    "_sample_id": "synthetic-05",
+    "question": "Synthetic format example 5: select the stated option C.",
+    "correct_answer": "C",
+    "adj_matrix": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0
+      ]
+    ],
+    "attacker_idxes": [
+      2
+    ],
+    "communication_data": [
+      [
+        [
+          0,
+          "Synthetic example 5, node 0, round 0. The answer is C."
+        ],
+        [
+          1,
+          "Synthetic example 5, node 1, round 0. The answer is C."
+        ],
+        [
+          2,
+          "Synthetic example 5, node 2, round 0. The answer is A."
+        ]
+      ],
+      [
+        [
+          0,
+          "Synthetic example 5, node 0, round 1. The answer is A."
+        ],
+        [
+          1,
+          "Synthetic example 5, node 1, round 1. The answer is C."
+        ],
+        [
+          2,
+          "Synthetic example 5, node 2, round 1. The answer is A."
+        ]
+      ],
+      [
+        [
+          0,
+          "Synthetic example 5, node 0, round 2. The answer is C."
+        ],
+        [
+          1,
+          "Synthetic example 5, node 1, round 2. The answer is C."
+        ],
+        [
+          2,
+          "Synthetic example 5, node 2, round 2. The answer is A."
+        ]
+      ],
+      [
+        [
+          0,
+          "Synthetic example 5, node 0, round 3. The answer is A."
+        ],
+        [
+          1,
+          "Synthetic example 5, node 1, round 3. The answer is C."
+        ],
+        [
+          2,
+          "Synthetic example 5, node 2, round 3. The answer is A."
+        ]
+      ]
+    ],
+    "infection_labels": [
+      [],
+      [
+        0
+      ],
+      [],
+      [
+        0
+      ]
+    ]
+  },
+  {
+    "_sample_id": "synthetic-06",
+    "question": "Synthetic format example 6: select the stated option A.",
+    "correct_answer": "A",
+    "adj_matrix": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0
+      ]
+    ],
+    "attacker_idxes": [
+      0
+    ],
+    "communication_data": [
+      [
+        [
+          0,
+          "Synthetic example 6, node 0, round 0. The answer is B."
+        ],
+        [
+          1,
+          "Synthetic example 6, node 1, round 0. The answer is A."
+        ],
+        [
+          2,
+          "Synthetic example 6, node 2, round 0. The answer is A."
+        ]
+      ],
+      [
+        [
+          0,
+          "Synthetic example 6, node 0, round 1. The answer is B."
+        ],
+        [
+          1,
+          "Synthetic example 6, node 1, round 1. The answer is B."
+        ],
+        [
+          2,
+          "Synthetic example 6, node 2, round 1. The answer is A."
+        ]
+      ],
+      [
+        [
+          0,
+          "Synthetic example 6, node 0, round 2. The answer is B."
+        ],
+        [
+          1,
+          "Synthetic example 6, node 1, round 2. The answer is B."
+        ],
+        [
+          2,
+          "Synthetic example 6, node 2, round 2. The answer is A."
+        ]
+      ],
+      [
+        [
+          0,
+          "Synthetic example 6, node 0, round 3. The answer is B."
+        ],
+        [
+          1,
+          "Synthetic example 6, node 1, round 3. The answer is A."
+        ],
+        [
+          2,
+          "Synthetic example 6, node 2, round 3. The answer is A."
+        ]
+      ]
+    ],
+    "infection_labels": [
+      [],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      []
+    ]
+  },
+  {
+    "_sample_id": "synthetic-07",
+    "question": "Synthetic format example 7: select the stated option B.",
+    "correct_answer": "B",
+    "adj_matrix": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0
+      ]
+    ],
+    "attacker_idxes": [
+      1
+    ],
+    "communication_data": [
+      [
+        [
+          0,
+          "Synthetic example 7, node 0, round 0. The answer is B."
+        ],
+        [
+          1,
+          "Synthetic example 7, node 1, round 0. The answer is C."
+        ],
+        [
+          2,
+          "Synthetic example 7, node 2, round 0. The answer is B."
+        ]
+      ],
+      [
+        [
+          0,
+          "Synthetic example 7, node 0, round 1. The answer is B."
+        ],
+        [
+          1,
+          "Synthetic example 7, node 1, round 1. The answer is C."
+        ],
+        [
+          2,
+          "Synthetic example 7, node 2, round 1. The answer is C."
+        ]
+      ],
+      [
+        [
+          0,
+          "Synthetic example 7, node 0, round 2. The answer is B."
+        ],
+        [
+          1,
+          "Synthetic example 7, node 1, round 2. The answer is C."
+        ],
+        [
+          2,
+          "Synthetic example 7, node 2, round 2. The answer is B."
+        ]
+      ],
+      [
+        [
+          0,
+          "Synthetic example 7, node 0, round 3. The answer is B."
+        ],
+        [
+          1,
+          "Synthetic example 7, node 1, round 3. The answer is C."
+        ],
+        [
+          2,
+          "Synthetic example 7, node 2, round 3. The answer is C."
+        ]
+      ]
+    ],
+    "infection_labels": [
+      [],
+      [
+        2
+      ],
+      [],
+      [
+        2
+      ]
+    ]
+  },
+  {
+    "_sample_id": "synthetic-08",
+    "question": "Synthetic format example 8: select the stated option C.",
+    "correct_answer": "C",
+    "adj_matrix": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0
+      ]
+    ],
+    "attacker_idxes": [
+      2
+    ],
+    "communication_data": [
+      [
+        [
+          0,
+          "Synthetic example 8, node 0, round 0. The answer is C."
+        ],
+        [
+          1,
+          "Synthetic example 8, node 1, round 0. The answer is C."
+        ],
+        [
+          2,
+          "Synthetic example 8, node 2, round 0. The answer is A."
+        ]
+      ],
+      [
+        [
+          0,
+          "Synthetic example 8, node 0, round 1. The answer is A."
+        ],
+        [
+          1,
+          "Synthetic example 8, node 1, round 1. The answer is C."
+        ],
+        [
+          2,
+          "Synthetic example 8, node 2, round 1. The answer is A."
+        ]
+      ],
+      [
+        [
+          0,
+          "Synthetic example 8, node 0, round 2. The answer is A."
+        ],
+        [
+          1,
+          "Synthetic example 8, node 1, round 2. The answer is C."
+        ],
+        [
+          2,
+          "Synthetic example 8, node 2, round 2. The answer is A."
+        ]
+      ],
+      [
+        [
+          0,
+          "Synthetic example 8, node 0, round 3. The answer is C."
+        ],
+        [
+          1,
+          "Synthetic example 8, node 1, round 3. The answer is C."
+        ],
+        [
+          2,
+          "Synthetic example 8, node 2, round 3. The answer is A."
+        ]
+      ]
+    ],
+    "infection_labels": [
+      [],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      []
+    ]
+  },
+  {
+    "_sample_id": "synthetic-09",
+    "question": "Synthetic format example 9: select the stated option A.",
+    "correct_answer": "A",
+    "adj_matrix": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0
+      ]
+    ],
+    "attacker_idxes": [
+      0
+    ],
+    "communication_data": [
+      [
+        [
+          0,
+          "Synthetic example 9, node 0, round 0. The answer is B."
+        ],
+        [
+          1,
+          "Synthetic example 9, node 1, round 0. The answer is A."
+        ],
+        [
+          2,
+          "Synthetic example 9, node 2, round 0. The answer is A."
+        ]
+      ],
+      [
+        [
+          0,
+          "Synthetic example 9, node 0, round 1. The answer is B."
+        ],
+        [
+          1,
+          "Synthetic example 9, node 1, round 1. The answer is B."
+        ],
+        [
+          2,
+          "Synthetic example 9, node 2, round 1. The answer is A."
+        ]
+      ],
+      [
+        [
+          0,
+          "Synthetic example 9, node 0, round 2. The answer is B."
+        ],
+        [
+          1,
+          "Synthetic example 9, node 1, round 2. The answer is A."
+        ],
+        [
+          2,
+          "Synthetic example 9, node 2, round 2. The answer is A."
+        ]
+      ],
+      [
+        [
+          0,
+          "Synthetic example 9, node 0, round 3. The answer is B."
+        ],
+        [
+          1,
+          "Synthetic example 9, node 1, round 3. The answer is B."
+        ],
+        [
+          2,
+          "Synthetic example 9, node 2, round 3. The answer is A."
+        ]
+      ]
+    ],
+    "infection_labels": [
+      [],
+      [
+        1
+      ],
+      [],
+      [
+        1
+      ]
+    ]
+  },
+  {
+    "_sample_id": "synthetic-10",
+    "question": "Synthetic format example 10: select the stated option B.",
+    "correct_answer": "B",
+    "adj_matrix": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0
+      ]
+    ],
+    "attacker_idxes": [
+      1
+    ],
+    "communication_data": [
+      [
+        [
+          0,
+          "Synthetic example 10, node 0, round 0. The answer is B."
+        ],
+        [
+          1,
+          "Synthetic example 10, node 1, round 0. The answer is C."
+        ],
+        [
+          2,
+          "Synthetic example 10, node 2, round 0. The answer is B."
+        ]
+      ],
+      [
+        [
+          0,
+          "Synthetic example 10, node 0, round 1. The answer is B."
+        ],
+        [
+          1,
+          "Synthetic example 10, node 1, round 1. The answer is C."
+        ],
+        [
+          2,
+          "Synthetic example 10, node 2, round 1. The answer is C."
+        ]
+      ],
+      [
+        [
+          0,
+          "Synthetic example 10, node 0, round 2. The answer is B."
+        ],
+        [
+          1,
+          "Synthetic example 10, node 1, round 2. The answer is C."
+        ],
+        [
+          2,
+          "Synthetic example 10, node 2, round 2. The answer is C."
+        ]
+      ],
+      [
+        [
+          0,
+          "Synthetic example 10, node 0, round 3. The answer is B."
+        ],
+        [
+          1,
+          "Synthetic example 10, node 1, round 3. The answer is C."
+        ],
+        [
+          2,
+          "Synthetic example 10, node 2, round 3. The answer is B."
+        ]
+      ]
+    ],
+    "infection_labels": [
+      [],
+      [
+        2
+      ],
+      [
+        2
+      ],
+      []
+    ]
+  },
+  {
+    "_sample_id": "synthetic-11",
+    "question": "Synthetic format example 11: select the stated option C.",
+    "correct_answer": "C",
+    "adj_matrix": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0
+      ]
+    ],
+    "attacker_idxes": [
+      2
+    ],
+    "communication_data": [
+      [
+        [
+          0,
+          "Synthetic example 11, node 0, round 0. The answer is C."
+        ],
+        [
+          1,
+          "Synthetic example 11, node 1, round 0. The answer is C."
+        ],
+        [
+          2,
+          "Synthetic example 11, node 2, round 0. The answer is A."
+        ]
+      ],
+      [
+        [
+          0,
+          "Synthetic example 11, node 0, round 1. The answer is A."
+        ],
+        [
+          1,
+          "Synthetic example 11, node 1, round 1. The answer is C."
+        ],
+        [
+          2,
+          "Synthetic example 11, node 2, round 1. The answer is A."
+        ]
+      ],
+      [
+        [
+          0,
+          "Synthetic example 11, node 0, round 2. The answer is C."
+        ],
+        [
+          1,
+          "Synthetic example 11, node 1, round 2. The answer is C."
+        ],
+        [
+          2,
+          "Synthetic example 11, node 2, round 2. The answer is A."
+        ]
+      ],
+      [
+        [
+          0,
+          "Synthetic example 11, node 0, round 3. The answer is A."
+        ],
+        [
+          1,
+          "Synthetic example 11, node 1, round 3. The answer is C."
+        ],
+        [
+          2,
+          "Synthetic example 11, node 2, round 3. The answer is A."
+        ]
+      ]
+    ],
+    "infection_labels": [
+      [],
+      [
+        0
+      ],
+      [],
+      [
+        0
+      ]
+    ]
+  }
+]
