@@ -19,7 +19,9 @@ class RIPMGuard:
     def __init__(self, model_path, device=None, adj_matrix=None, sample_template=None,
                  repair_mode="auto", control_strategy="full",
                  trust_threshold=None, repair_beta=None):
-        self.bundle, self.builder, self.model, self.device = load_model(model_path, device)
+        self.bundle, builder, self.model, self.device = load_model(model_path, device)
+        self.builder = copy.copy(builder)
+        self.builder.embedding_cache = {}
         self.task, self.attack_type = str(self.bundle["task"]), str(self.bundle["attack_type"])
         self.thresholds = self.bundle["thresholds"]
         parameters = self.bundle.get("repair_parameters", {})
@@ -45,6 +47,7 @@ class RIPMGuard:
         elif sample_template is not None:
             self.adj_matrix = _plain_adj(self.sample_template.get("adj_matrix"))
         self.history.clear()
+        self.builder.embedding_cache.clear()
         self.cumulative_sources.clear()
         self.cumulative_infected.clear()
 

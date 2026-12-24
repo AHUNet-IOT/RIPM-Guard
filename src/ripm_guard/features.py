@@ -173,6 +173,7 @@ class FeatureBuilder:
         self.encoder = encoder
         self.ablation = ablation
         self.feature_dim: int | None = None
+        self.embedding_cache: dict[str, np.ndarray] | None = None
 
     def fit(self, samples: Sequence[Mapping[str, Any]]):
         _ = self.encoder.dimension
@@ -195,6 +196,17 @@ class FeatureBuilder:
             feature[:, numeric_start + np.asarray(self.TOPOLOGY_NUMERIC)] = 0.0
         return feature
 
+    def _encode_messages(self, texts: list[str]) -> np.ndarray:
+        cache = self.embedding_cache
+        if cache is None:
+            return self.encoder.encode(texts)
+
+        # Encode new replies once, then restore the full round and agent order.
+        missing = list(dict.fromkeys(text for text in texts if text not in cache))
+        if missing:
+            cache.update(zip(missing, self.encoder.encode(missing), strict=True))
+        return np.stack([cache[text] for text in texts])
+
     def transform(self, sample: Mapping[str, Any]) -> tuple[np.ndarray, np.ndarray, np.ndarray]:
         turns = rounds(sample)
         sizes = [len(sample.get("adj_matrix") or [])]
@@ -206,7 +218,7 @@ class FeatureBuilder:
             raise ValueError("sample contains no communication rounds")
         raw_adj = base_adj(sample, n)
         messages = [{idx: value for idx, value in turn} for turn in turns]
-        current = self.encoder.encode(
+        current = self._encode_messages(
             [messages[t].get(i, "") for t in range(t_len) for i in range(n)]
         ).reshape(t_len, n, -1)
         dim = current.shape[-1]
